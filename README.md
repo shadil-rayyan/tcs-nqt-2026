@@ -19,6 +19,10 @@ Welcome to the **TCS NQT Previous Year Coding Questions Bank**! This repository 
 * [GeeksforGeeks – TCS NQT Preparation Guide](https://www.geeksforgeeks.org/competitive-exam-experiences/tcs-nqt-exam-preparation-and-guide/)
 * [OnlineStudy4U – TCS NQT Previous Year Questions](https://onlinestudy4u.in/category/tcs-pyq/)
 
+  
+## 📝 Google Drive 
+  * [Aptitude ](drive.google.com/drive/folders/1xfMT00dN7vFpkMxWi6s-43-P6zHz1_LO)
+
 ## 💻 Coding Question Sheet
 
 * [TakeUForward – TCS NQT Coding Sheet](https://takeuforward.org/interviews/tcs-nqt-coding-sheet-tcs-coding-questions/)
